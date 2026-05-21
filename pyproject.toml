@@ -1,0 +1,12 @@
+[project]
+name = "db-03-financedr"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "duckdb>=1.5.3",
+    "finance-datareader>=0.9.202",
+    "flet>=0.85.1",
+    "pandas>=3.0.3",
+]
